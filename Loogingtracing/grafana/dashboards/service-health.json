@@ -1,0 +1,19 @@
+{
+  "title": "Service Health Dashboard",
+  "dashboard": {
+    "id": null,
+    "panels": [
+      {
+        "type": "graph",
+        "title": "HTTP Request Duration",
+        "targets": [
+          {
+            "expr": "http_request_duration_seconds",
+            "legendFormat": "{{method}} {{route}} {{status_code}}",
+            "refId": "A"
+          }
+        ]
+      }
+    ]
+  }
+}
